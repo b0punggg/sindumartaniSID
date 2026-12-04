@@ -1,0 +1,42 @@
+# Environment & secrets
+.env
+.e2e.env.example
+desa/config/database.php
+desa/config/whatsapp.php
+desa/app_key
+
+# Dump database (jangan di web/repo)
+*.sql
+u1478535_dbsid.sql
+
+# Upload & cache desa (besar / data runtime)
+desa/upload/
+desa/cache/
+desa/arsip/
+
+# Runtime storage
+storage/logs/*
+!storage/logs/.gitkeep
+storage/framework/cache/data/*
+!storage/framework/cache/data/.gitkeep
+storage/framework/sessions/*
+!storage/framework/sessions/.gitkeep
+storage/framework/views/*
+!storage/framework/views/.gitkeep
+
+# Backup & lokal
+backup_inkremental/*
+!backup_inkremental/.htaccess
+!backup_inkremental/.gitignore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+info.php
+
+# Catatan: vendor DIKOMIT agar deploy cPanel tidak wajib composer install.
+# Jika server punya Composer dan ingin repo lebih ringan, uncomment baris berikut:
+# /vendor/

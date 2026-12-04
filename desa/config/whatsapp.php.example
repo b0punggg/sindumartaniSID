@@ -1,0 +1,15 @@
+<?php
+
+defined('BASEPATH') || exit('No direct script access allowed');
+
+/**
+ * Salin menjadi whatsapp.php di server jika fitur WA dipakai.
+ * Jangan commit token asli ke Git.
+ */
+return [
+    'aktif'       => false,
+    'url'         => 'http://127.0.0.1:3000/api/gateway/kirim',
+    'dokumen_url' => 'http://127.0.0.1:3000/api/gateway/dokumen',
+    'token'       => 'ganti_token',
+    'pengirim'    => '',
+];

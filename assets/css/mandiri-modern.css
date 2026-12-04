@@ -1,0 +1,504 @@
+/* Tampilan layanan mandiri mengikuti tema situs publik. */
+
+body.mandiri-modern {
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif !important;
+    color: #111;
+    background: #f4f7fb;
+}
+
+body.mandiri-modern,
+body.mandiri-modern button,
+body.mandiri-modern input,
+body.mandiri-modern select,
+body.mandiri-modern textarea,
+body.mandiri-modern .navbar-nav > li > a,
+body.mandiri-modern .btn,
+body.mandiri-modern .box-title,
+body.mandiri-modern h1,
+body.mandiri-modern h2,
+body.mandiri-modern h3,
+body.mandiri-modern h4 {
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+}
+
+/* Masuk, daftar, lupa PIN */
+html,
+body.login.mandiri-modern {
+    min-height: 100%;
+    background-color: #0b4f9c !important;
+    background-image: none !important;
+}
+
+body.login.mandiri-modern .top-content {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 36px 16px;
+    background: #0b4f9c !important;
+}
+
+body.login.mandiri-modern .inner-bg,
+body.login.mandiri-modern .container,
+body.login.mandiri-modern .row {
+    width: 100%;
+}
+
+body.login.mandiri-modern .top-content .inner-bg {
+    display: block;
+    height: auto;
+    min-height: calc(100vh - 72px);
+    padding: 0;
+    background: transparent !important;
+}
+
+body.login.mandiri-modern .row {
+    display: block;
+}
+
+body.login.mandiri-modern .form-box,
+body.login.mandiri-modern .form-box.col-sm-6 {
+    float: none;
+    display: block;
+    flex-direction: column;
+    width: min(440px, 100%) !important;
+    max-width: 440px;
+    margin: 0 auto !important;
+    padding: 0;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 24px 60px rgba(8, 32, 68, 0.22);
+    overflow: hidden;
+}
+
+body.login.mandiri-modern .form-box > .form-top,
+body.login.mandiri-modern .form-box > .form-bottom,
+body.login.mandiri-modern .form-top,
+body.login.mandiri-modern .form-bottom {
+    display: block;
+    width: 100% !important;
+    max-height: none;
+    overflow: visible;
+    background: #fff !important;
+    padding: 28px 28px 8px;
+    text-align: center;
+    color: #17324d;
+}
+
+body.login.mandiri-modern .form-bottom {
+    padding-top: 8px;
+    padding-bottom: 24px;
+}
+
+body.login.mandiri-modern .form-top img {
+    display: block;
+    width: 96px !important;
+    height: 96px !important;
+    max-width: 96px !important;
+    max-height: 96px !important;
+    object-fit: contain;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+    background: transparent;
+}
+
+body.login.mandiri-modern .form-top > .login-footer-top h1,
+body.login.mandiri-modern .login-footer-top h1 {
+    margin: 0;
+    padding: 0;
+    color: #0b4f9c !important;
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+    font-size: 26px !important;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    text-shadow: none;
+}
+
+body.login.mandiri-modern .login-footer-top h3 {
+    margin: 12px 0 0;
+    color: #5c6b7a;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.55;
+}
+
+body.login.mandiri-modern .login-form input.form-control,
+body.login.mandiri-modern .form-control {
+    display: block;
+    width: 100% !important;
+    height: 48px;
+    margin: 0;
+    background: #fff;
+    border: 1px solid #d7e3f2;
+    border-radius: 12px;
+    box-shadow: none;
+    font-size: 15px;
+}
+
+body.login.mandiri-modern .form-control:focus {
+    border-color: #0b4f9c;
+    box-shadow: 0 0 0 3px rgba(11, 79, 156, 0.12);
+}
+
+body.login.mandiri-modern button.btn,
+body.login.mandiri-modern .btn,
+body.login.mandiri-modern .btn.bg-green {
+    width: 100% !important;
+    height: 46px;
+    border: 0;
+    border-radius: 12px;
+    background: #0b4f9c !important;
+    color: #fff !important;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+body.login.mandiri-modern .form-group a .btn {
+    background: #fff !important;
+    color: #0b4f9c !important;
+    border: 1px solid #c5d7ee;
+}
+
+body.login.mandiri-modern .login-alt-links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 14px;
+    margin: 2px 0 14px;
+}
+
+body.login.mandiri-modern .login-alt-links a {
+    background: none !important;
+    border: 0 !important;
+    color: #5c6b7a;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.3;
+    text-decoration: none;
+}
+
+body.login.mandiri-modern .login-alt-links a:hover {
+    color: #0b4f9c;
+}
+
+body.login.mandiri-modern .login-footer-bottom {
+    margin-top: 8px;
+    color: #7b8794;
+    font-size: 12px;
+}
+
+body.login.mandiri-modern .alert {
+    border: 0;
+    border-radius: 12px;
+    text-align: left;
+}
+
+/* Halaman setelah masuk */
+body.mandiri-modern.skin-blue {
+    background: #f4f7fb;
+}
+
+body.mandiri-modern.skin-blue .main-header .navbar,
+body.mandiri-modern.skin-blue .main-header .navbar .nav > li > a {
+    background: #fff;
+    border-bottom: 1px solid #e6edf3;
+    box-shadow: none;
+    color: #17324d;
+}
+
+body.mandiri-modern.skin-blue .main-header .navbar .nav > li > a:hover,
+body.mandiri-modern.skin-blue .main-header .navbar .nav > li > a:focus,
+body.mandiri-modern.skin-blue .main-header .navbar .navbar-brand:hover {
+    background: transparent;
+    color: #0b4f9c;
+}
+
+body.mandiri-modern .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 60px;
+    font-weight: 800;
+    color: #0b4f9c !important;
+}
+
+body.mandiri-modern .logo-brand {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 40px;
+    margin: 0;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+body.mandiri-modern .navbar-toggle {
+    border: 0;
+    color: #0b4f9c;
+}
+
+body.mandiri-modern .content-wrapper {
+    background: #f4f7fb !important;
+}
+
+body.mandiri-modern .content-header {
+    padding-top: 16px;
+}
+
+body.mandiri-modern .info-box {
+    min-height: 74px;
+    margin-bottom: 12px;
+    background: #fff;
+    border: 1px solid #e6edf3;
+    border-radius: 16px;
+    box-shadow: none;
+}
+
+body.mandiri-modern .info-box.bg-green .info-box-icon,
+body.mandiri-modern .info-box.bg-yellow .info-box-icon,
+body.mandiri-modern .info-box.bg-aqua .info-box-icon,
+body.mandiri-modern .info-box.bg-red .info-box-icon,
+body.mandiri-modern .info-box-icon {
+    width: 74px;
+    height: 72px;
+    line-height: 72px;
+    background: #e8f1fb !important;
+    color: #0b4f9c !important;
+    border-radius: 16px 0 0 16px;
+}
+
+body.mandiri-modern .info-box.bg-green,
+body.mandiri-modern .info-box.bg-yellow,
+body.mandiri-modern .info-box.bg-aqua,
+body.mandiri-modern .info-box.bg-red {
+    background: #fff !important;
+    color: #17324d;
+}
+
+body.mandiri-modern .info-box-text-widget {
+    color: #17324d;
+    font-size: 18px;
+    line-height: 72px;
+}
+
+body.mandiri-modern .box,
+body.mandiri-modern .box.box-solid,
+body.mandiri-modern .box.box-primary,
+body.mandiri-modern .box.box-info,
+body.mandiri-modern .box.box-success,
+body.mandiri-modern .box.box-warning,
+body.mandiri-modern .box.box-danger {
+    border: 1px solid #e6edf3;
+    border-radius: 18px;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+body.mandiri-modern .box-header,
+body.mandiri-modern .box-header.bg-blue,
+body.mandiri-modern .box-header.bg-green,
+body.mandiri-modern .box-header.bg-aqua,
+body.mandiri-modern .box-header.bg-red,
+body.mandiri-modern .box-header.bg-yellow,
+body.mandiri-modern .box-header.bg-navy,
+body.mandiri-modern .box-header.bg-purple {
+    background: #fff !important;
+    border-bottom: 1px solid #eef3f8;
+    color: #0b4f9c !important;
+}
+
+body.mandiri-modern .box-title,
+body.mandiri-modern .box-header .box-title {
+    color: #0b4f9c !important;
+    font-size: 18px;
+    text-transform: none;
+}
+
+body.mandiri-modern .box-body {
+    border-radius: 0;
+}
+
+body.mandiri-modern .box-body.box-line img {
+    width: 112px;
+    height: 112px;
+    margin: 8px auto;
+    object-fit: cover;
+    display: block;
+}
+
+body.mandiri-modern .btn-social {
+    border: 1px solid #d7e3f2 !important;
+    border-radius: 12px;
+    background: #fff !important;
+    color: #0b4f9c !important;
+    text-align: left;
+    font-weight: 700;
+}
+
+body.mandiri-modern .btn-social.bg-red {
+    color: #b42318 !important;
+    border-color: #f3c4c0 !important;
+}
+
+body.mandiri-modern .btn-primary,
+body.mandiri-modern .btn-success,
+body.mandiri-modern .btn-info,
+body.mandiri-modern .bg-blue,
+body.mandiri-modern .btn-primary.btn-social {
+    background: #0b4f9c;
+    border-color: #0b4f9c;
+}
+
+body.mandiri-modern .content .btn-primary,
+body.mandiri-modern .box-header .btn-primary,
+body.mandiri-modern .box-footer .btn-primary {
+    color: #fff;
+    border-radius: 10px;
+}
+
+body.mandiri-modern .table {
+    background: #fff;
+}
+
+body.mandiri-modern .table > thead > tr > th {
+    border-bottom: 1px solid #e6edf3;
+    color: #5c6b7a;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+body.mandiri-modern .dataTables_wrapper {
+    overflow-x: auto;
+}
+
+body.mandiri-modern .form-control,
+body.mandiri-modern .select2-container--default .select2-selection--single {
+    border-color: #d7e3f2;
+    border-radius: 10px;
+    min-height: 38px;
+}
+
+body.mandiri-modern .main-footer {
+    background: #fff;
+    border-top: 1px solid #e6edf3;
+    color: #5c6b7a;
+}
+
+body.mandiri-modern .user-header {
+    background: #0b4f9c !important;
+}
+
+body.mandiri-modern .modal-content {
+    border: 0;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+body.mandiri-modern .modal-header {
+    background: #0b4f9c;
+    color: #fff;
+}
+
+@media (max-width: 1100px) {
+    body.mandiri-modern .navbar-header {
+        float: none;
+        padding-left: 46px;
+    }
+
+    body.mandiri-modern .navbar-toggle {
+        display: block;
+        position: absolute;
+        top: 8px;
+        left: 8px;
+        right: auto;
+        z-index: 3;
+        margin: 0;
+        border: 0;
+        color: #0b4f9c !important;
+    }
+
+    body.mandiri-modern .navbar-collapse.pull-left {
+        display: none !important;
+        float: none;
+        width: 100%;
+        border-top: 1px solid #e6edf3;
+    }
+
+    body.mandiri-modern .main-header,
+    body.mandiri-modern .main-header .navbar,
+    body.mandiri-modern .main-header .container {
+        overflow: visible;
+    }
+
+    body.mandiri-modern .navbar-collapse.pull-left.in,
+    body.mandiri-modern .navbar-collapse.pull-left.collapsing {
+        display: block !important;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 1040;
+        background: #fff;
+        border-bottom: 1px solid #e6edf3;
+        box-shadow: 0 16px 32px rgba(8, 32, 68, 0.08);
+    }
+
+    body.mandiri-modern .navbar-collapse.pull-left .navbar-nav {
+        float: none;
+        margin: 0;
+    }
+
+    body.mandiri-modern .navbar-custom-menu {
+        position: absolute;
+        top: 0;
+        right: 15px;
+    }
+}
+
+@media (min-width: 768px) {
+    body.mandiri-modern .content > .row > .col-md-3 {
+        float: left !important;
+        width: 260px;
+    }
+
+    body.mandiri-modern .content > .row > .col-md-9 {
+        float: left !important;
+        width: calc(100% - 260px);
+    }
+}
+
+@media (max-width: 767px) {
+    body.login.mandiri-modern .form-top,
+    body.login.mandiri-modern .form-bottom {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    body.login.mandiri-modern .login-footer-top h1,
+    body.login.mandiri-modern .form-top > .login-footer-top h1 {
+        font-size: 22px !important;
+    }
+
+    body.mandiri-modern .content-header .row.hidden-xs {
+        display: block !important;
+    }
+
+    body.mandiri-modern .content-header .col-md-3,
+    body.mandiri-modern .content > .row > .col-md-3,
+    body.mandiri-modern .content > .row > .col-md-9 {
+        width: 100%;
+        float: none;
+    }
+
+    body.mandiri-modern .main-header .navbar {
+        margin-left: 0;
+    }
+
+    body.mandiri-modern .navbar-custom-menu > .navbar-nav > li:not(.user-menu) {
+        display: none;
+    }
+
+    body.mandiri-modern .navbar-brand {
+        max-width: calc(100% - 120px);
+        overflow: hidden;
+        font-size: 14px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+}

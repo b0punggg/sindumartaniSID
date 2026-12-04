@@ -1,0 +1,16 @@
+<?php
+// -------------------------------------------------------------------------
+// Salin file ini menjadi database.php di server, lalu isi kredensial cPanel.
+// File database.php JANGAN di-commit ke Git.
+// -------------------------------------------------------------------------
+
+$db['default']['hostname'] = 'localhost';
+$db['default']['username'] = 'u1478535_userdb';
+$db['default']['password'] = 'ganti_password_db';
+$db['default']['port']     = 3306;
+$db['default']['database'] = 'u1478535_namadb';
+$db['default']['dbcollat'] = 'utf8mb4_general_ci';
+$db['default']['stricton'] = true;
+$db['default']['options']  = [
+    // PDO::ATTR_EMULATE_PREPARES => true,
+];

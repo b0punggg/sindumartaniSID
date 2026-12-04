@@ -1,0 +1,85 @@
+# ============================================================================
+# HTACCESS CONFIGURATION - OpenSID
+# ============================================================================
+# Lokal Laragon: subfolder /OpenSID-umum/, HTTPS dimatikan.
+# ============================================================================
+
+RewriteEngine On
+
+# Subfolder Laragon
+RewriteBase /OpenSID-umum/
+
+# Allow existing files and directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Don't rewrite index.php, resources, or robots.txt
+RewriteCond %{REQUEST_URI} !^/index\.php
+RewriteCond %{REQUEST_URI} !^/resources
+RewriteCond %{REQUEST_URI} !^/robots\.txt
+
+# Route all requests to index.php
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+
+# ============================================================================
+# SECURITY - Folder Protection
+# ============================================================================
+RewriteRule ^(\.git|\.github|bin) - [F,L]
+
+Options -Indexes
+
+# HTTPS redirect dimatikan untuk pengembangan lokal (Laragon memakai http).
+
+# ============================================================================
+# SECURITY - File Protection
+# ============================================================================
+
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(composer\.json|composer\.lock|mitra|app_key|phpunit\.xml|phpunit\.xml\.dist|rector)">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(?i)\.(zip|rar)$">
+    Require all denied
+</FilesMatch>
+
+# ============================================================================
+# BROWSER CACHING - Optimize Performance
+# ============================================================================
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access 1 year"
+
+  AddType application/Cabin-Regular-TTF .ttf
+  AddType application/fontawesome-webfont .woff2
+
+  ExpiresByType image/jpg "access 1 year"
+  ExpiresByType image/jpeg "access 1 year"
+  ExpiresByType image/gif "access 1 year"
+  ExpiresByType image/png "access 1 year"
+  ExpiresByType image/webp "access 1 year"
+  ExpiresByType image/svg+xml "access 1 year"
+  ExpiresByType image/x-icon "access 1 year"
+
+  ExpiresByType video/mp4 "access 1 year"
+  ExpiresByType video/mpeg "access 1 year"
+
+  ExpiresByType text/css "access 1 year"
+  ExpiresByType application/javascript "access 1 year"
+  ExpiresByType application/x-javascript "access 1 year"
+
+  ExpiresByType application/pdf "access 1 year"
+  ExpiresByType application/x-shockwave-flash "access 1 year"
+  ExpiresByType application/font-woff "access 1 year"
+  ExpiresByType application/font-woff2 "access 1 year"
+</IfModule>
+
+<IfModule security2_module>
+    SecRule REQUEST_URI "@beginsWith /pelanggan/pemesanan" \
+        "id:10001,phase:1,pass,nolog,ctl:ruleEngine=Off"
+</IfModule>
+
+SetEnv CI_ENV "development"
