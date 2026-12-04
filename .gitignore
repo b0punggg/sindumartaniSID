@@ -24,8 +24,8 @@ storage/framework/sessions/*
 storage/framework/views/*
 !storage/framework/views/.gitkeep
 
-# Backup & lokal
-backup_inkremental/*
+# Backup & lokal (pertahankan file pengaman)
+backup_inkremental/**
 !backup_inkremental/.htaccess
 !backup_inkremental/.gitignore
 
