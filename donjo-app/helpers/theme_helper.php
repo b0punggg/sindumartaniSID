@@ -145,10 +145,13 @@ if (! function_exists('theme_asset')) {
      */
     function theme_asset(string $uri, $config = [])
     {
-        $params      = array_merge(['file' => $uri, 'v' => VERSION], $config);
+        // Langsung ke file statis tema (hindari /theme_asset yang butuh ekstensi PHP fileinfo).
+        $uri    = ltrim($uri, '/');
+        $params = array_merge(['v' => VERSION], $config);
+        unset($params['file']);
         $queryString = http_build_query($params);
 
-        return base_url('theme_asset/' . theme_active()->slug . '?' . $queryString);
+        return base_url(rtrim(theme_full_path(), '/') . '/assets/' . $uri . ($queryString !== '' ? '?' . $queryString : ''));
     }
 }
 
